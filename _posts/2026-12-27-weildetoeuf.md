@@ -77,13 +77,13 @@ Je ne sais pas trancher entre eux, et je ne suis pas sûr qu'il le faille. Il me
 
 ### Sources
 
-- Simone Weil (1951) *La Condition ouvrière*, Gallimard (contient le *Journal d'usine*, les lettres à Albertine Thévenon, à Auguste Detœuf et à un ingénieur directeur d'usine, « La rationalisation » et « Condition première d'un travail non servile »)
+- Simone Weil (1951) *La Condition ouvrière* (contient le *Journal d'usine*, les lettres à Albertine Thévenon, à Auguste Detœuf et à un ingénieur directeur d'usine, « La rationalisation » et « Condition première d'un travail non servile »)
 - Auguste Detœuf (1938) *Propos de O.L. Barenton, confiseur*
 - Alexis de Tocqueville (1840) *De la démocratie en Amérique*, tome II, deuxième partie, chapitre XX
 - Déclaration des droits de l'homme et du citoyen (1789), article premier
-- Giuseppe Tomasi di Lampedusa (1958) *Il Gattopardo* (*Le Guépard*), Feltrinelli, première partie
+- Giuseppe Tomasi di Lampedusa (1958) *Il Gattopardo* (*Le Guépard*), première partie
 - Ivan Illich (1973) *La Convivialité*
 - André Gorz (1997) *Misères du présent, richesse du possible*
-- André Gorz (2019) *Éloge du suffisant*, PUF (réédition de « L'écologie politique entre expertocratie et autolimitation », *Actuel Marx*, 1992)
+- André Gorz (2019) *Éloge du suffisant* (réédition de « L'écologie politique entre expertocratie et autolimitation », *Actuel Marx*, 1992)
 - Marc de Basquiat et Gaspard Koenig (2014) *LIBER, un revenu de liberté pour tous*
 - Saskia Sassen (2014) *Expulsions*
